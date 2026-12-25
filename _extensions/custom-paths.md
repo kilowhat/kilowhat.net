@@ -8,7 +8,7 @@ nav_order: 50
 - **Price**: 10 USD lifetime license
 - **Bundled translations**: English
 - **Flarum compatibility**: 1.2+, 2.0+
-- See and purchase on [Floxum](https://floxum.org/extension/kilowhat/flarum-ext-custom-paths)
+- See and purchase on [Floxum](https://floxum.com/extension/kilowhat/flarum-ext-custom-paths)
 - See on [Flarum Discuss](https://discuss.flarum.org/d/23872)
 
 Table of content:
