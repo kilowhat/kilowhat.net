@@ -7,7 +7,7 @@ nav_order: 50
 
 - **Price**: 10 USD lifetime license
 - **Bundled translations**: English
-- **Flarum compatibility**: 1.2+
+- **Flarum compatibility**: 1.2+, 2.0+
 - See and purchase on [Floxum](https://floxum.org/extension/kilowhat/flarum-ext-custom-paths)
 - See on [Flarum Discuss](https://discuss.flarum.org/d/23872)
 
@@ -37,6 +37,17 @@ The screenshot below is outdated and only shows a subset of the settings availab
 
 ## Changelog
 
+### Version 2.0.0 - December 25, 2026
+
+- Flarum 2.0 compatibility.
+- Add support for Flarum Deck.
+- Add support for Flarum Messages.
+
+For now, all previously supported extensions are still listed in the settings, though not all of them are compatible with Flarum 2.0 yet.
+
+<details markdown="1">
+<summary markdown="span">Show older releases</summary>
+
 ### Version 1.9.0 - June 25, 2023
 
 - Fix user profile prefix not applying to new security page from Flarum 1.7.
@@ -54,9 +65,6 @@ The screenshot below is outdated and only shows a subset of the settings availab
 - Fix renamed profile tabs that were redirecting to the homepage instead of their intended new name.
 
 The extension was confirmed working on Flarum 1.5.
-
-<details markdown="1">
-<summary markdown="span">Show older releases</summary>
 
 ### Version 1.7.0 - August 17, 2022
 
@@ -143,6 +151,8 @@ An empty column means every version of the extension is supported by every versi
 | Flarum's Subscriptions                                                       |      |      |
 | Flarum's Flags                                                               |      |      |
 | Flarum's Mentions                                                            |      | 1.1+ |
+| Flarum's Deck                                                                | 2.0+ | 2.0+ |
+| Flarum's Messages                                                            | 2.0+ | 2.0+ |
 | [KILOWHAT Formulaire](/flarum/extensions/formulaire)                         |      | 1.2+ |
 | [FriendsOfFlarum's User Directory](https://discuss.flarum.org/d/5682)        |      |      |
 | [FriendsOfFlarum's Pages](https://discuss.flarum.org/d/18301)                |      |      |
@@ -234,7 +244,7 @@ Each of the paths can be customized by entering an alternate path segment in the
 
 **Be careful with path re-use**.
 Since version 1.1.0, you can re-use tokens that were part of other URLs in new paths.
-For example you can use `/t/` (originally for tags) for discussions, provided you set the tags path to something different.
+For example, you can use `/t/` (originally for tags) for discussions, provided you set the tags path to something different.
 The extension will not check for duplicated paths, but Flarum won't work correctly if you use the same path twice.
 
 There is no data validation, but for optimal compatibility with browsers you should only use the following:
